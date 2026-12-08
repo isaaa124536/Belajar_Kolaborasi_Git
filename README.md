@@ -1,3 +1,7 @@
-# Belajar_Kolaborasi_Git
+# Praktik Git dan GitHub
 
-Ainun
+Nama: Isa Fajar Raditya
+
+Deskripsi:
+Repository ini digunakan untuk latihan
+Git dan GitHub melalui Gamelab.
