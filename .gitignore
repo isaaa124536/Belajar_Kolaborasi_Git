@@ -1,1 +1,4 @@
 Git_Source_Control_MarcelinoAlfin.txt
+*.tmp
+*.log
+.DS_Store
